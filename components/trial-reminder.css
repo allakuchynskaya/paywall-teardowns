@@ -1,0 +1,17 @@
+/* Change these for your brand. Text on --tr-top, --tr-mark and --tr-accent needs a contrast of 4.5 or more. */
+.trial-reminder {
+  --tr-bg: #F1F0EE; --tr-card: #FFFFFF; --tr-fg: #17171B; --tr-muted: #5F5F68; --tr-line: #DCDBD7;
+  --tr-accent: #2F5BFF; --tr-accent-fg: #FFFFFF; --tr-soft: #E2E8FF;
+  --tr-top: #101A4A; --tr-top-fg: #FFFFFF; --tr-mark: #8DF0A8;
+}
+[data-theme='night'] .trial-reminder {
+  color-scheme: dark;
+  --tr-bg: #0E0F12; --tr-card: #1A1C21; --tr-fg: #F4F5F7; --tr-muted: #A3A8B3; --tr-line: #2C2F38;
+  --tr-accent: #C4F23C; --tr-accent-fg: #0E0F12; --tr-soft: #2A3312;
+  --tr-top: #1B1E28; --tr-top-fg: #F4F5F7; --tr-mark: #C4F23C;
+}
+[data-theme='warm'] .trial-reminder {
+  --tr-bg: #F7F3EE; --tr-card: #FFFFFF; --tr-fg: #1E1A17; --tr-muted: #6A625B; --tr-line: #E8E1D9;
+  --tr-accent: #C8371D; --tr-accent-fg: #FFFFFF; --tr-soft: #FCEAE4;
+  --tr-top: #1E1A17; --tr-top-fg: #FFFFFF; --tr-mark: #FF9F87;
+}

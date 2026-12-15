@@ -1,0 +1,20 @@
+app,step,screen,what_it_does,captured
+Tinder,1,Likes tab with a countdown,"The Likes tab shows a countdown to the next drop of likes and one line: do not wait, see all your Likes now with Gold. A Gold banner stays above the tab bar.",2026-12-02
+Tinder,2,"Three tiers, one feature list","Subscriptions opens a carousel of three tiers. The feature list is the same for all three, with a lock on what the current tier lacks.",2026-12-02
+Tinder,3,Paywall: price per week,"The headline names one feature. Plans scroll sideways: 1 week at €8.99, 1 month at €4.25 a week with a 53% saving tag, 6 months at €2.04 a week. Every price is per week.",2026-12-02
+Tinder,4,The total is on the button from the start,"The button says Continue, €16.99 total. That is the 1 month plan, even while the card in the middle of the screen is 1 week. After the feature list the button turns into a bar that names the plan: 1 Month, €16.99 total.",2026-12-02
+Tinder,5,"Gold: same layout, new headline","The next tier reuses the paywall. A new headline about seeing who likes you, and 6 months marked Best Value at €3.42 a week with a 76% saving tag.",2026-12-02
+Tinder,6,Super Likes sold in packs,"Three packs of 3, 15 and 30 Super Likes, with 23% and 42% saving tags. Under them one more row: or get Gold, which includes 2 free Super Likes a week.",2026-12-02
+Tinder,7,Boosts in a bottom sheet,A sheet lists Boosts with 1 left and Primetime Boosts with 0 left. One button: Get more Boosts.,2026-12-02
+Tinder,8,Profile: banner and three tiles,"On the profile a Gold banner sits above three tiles: Super Likes, Boosts, Subscriptions. Each opens its own purchase screen.",2026-12-02
+Duolingo,1,"Paid or free, as a question","The last onboarding screen asks where to start. Two cards: the paid plan marked Recommended, and free learning with ads.",2026-12-02
+Duolingo,2,Free against paid table,"A headline with a number: progress 4.2 times faster on the paid plan. Then a five-row table, the free column against the paid one. The button offers a free trial week.",2026-12-02
+Duolingo,3,You pick the reminder day,"A promise to remind you before the trial ends, with two dated options: 2 days before or 3 days before.",2026-12-02
+Duolingo,4,Plans: trial only on yearly,"Yearly individual and family plans come with 7 days free. The monthly plan sits lower under a no-trial heading. The button says try for €0.00. Individual is €80.99 a year, shown larger as €6.75 a month. Family is €119.99 a year, monthly is €11.99.",2026-12-02
+Duolingo,5,The store sheet repeats the terms,"The system purchase sheet states the 1-week free trial, the yearly price and the date the charge starts.",2026-12-02
+Higgsfield,1,Sign-in with a credits bonus,The sign-in sheet lists five providers. Under the email field one line: get 50 bonus credits for a business email.,2026-12-02
+Higgsfield,2,Discount banner with a countdown,"The home screen carries a banner: Get Premium with 31% off, a countdown under it and a Get Now button. Upgrade stays in the header.",2026-12-02
+Higgsfield,3,Free days for connecting a tool,A promo screen offers 3 days of unlimited use for connecting the product to an AI assistant.,2026-12-02
+Higgsfield,4,Offer page: timer above the plans,"The page opens with Unlock All Features with up to 31% off and a line that the discount expires in under three hours. Basic monthly at $5 comes first, then Pro annual with $29 struck to $20.",2026-12-02
+Higgsfield,5,Plan card with free generations,Pro monthly at $29 lists credits per month and a highlighted block of free generations on a named model.,2026-12-02
+Higgsfield,6,Proof and questions under the plans,"Below the plans: a line about a community of 40 million creators, review cards and a FAQ about credits.",2026-12-02
