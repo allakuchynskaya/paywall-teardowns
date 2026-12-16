@@ -21,7 +21,7 @@ Here are the three paywalls screen by screen, and a free skill that reviews your
 ## Review your paywall
 
 ```bash
-npx skills add alladesign/paywall-teardowns
+npx skills add allakuchynskaya/paywall-teardowns
 ```
 
 Or copy `skills/paywall-review` into `~/.claude/skills`. Then give your agent a screenshot or the code and ask:
