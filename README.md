@@ -1,6 +1,6 @@
 # Paywall teardowns
 
-![Paywall teardowns: three versions of a trial reminder screen](assets/cover.png)
+![Paywall teardowns: redrawn paywall screens of Tinder, Duolingo and Higgsfield](assets/cover.png)
 
 Tinder prices every plan per week and sells one-off packs next to the subscription. Duolingo lets you pick the day of the trial reminder before it shows a price. Higgsfield repeats one discount on the home screen and the offer page.
 
@@ -48,7 +48,7 @@ The user picks the day of the reminder before the trial starts. React and Tailwi
 
 I took the notes from my own screenshots, captured on 2 December 2026. Prices and offers change by country, account and week. Benchmarks come from [Adapty, State of Paywalls 2026](https://adapty.io/state-of-paywalls-2026/), [Adapty, State of In-App Subscriptions 2026](https://adapty.io/state-of-in-app-subscriptions-report/) and [RevenueCat, State of Subscription Apps 2026](https://www.revenuecat.com/state-of-subscription-apps/). Where I only have an opinion, the text says "my observation".
 
-There are no screenshots of the apps here, those belong to their owners. This project is not affiliated with any of them. Found a mistake or a changed screen? Open an issue.
+There are no screenshots of the apps here: I redrew the key screens from my notes, the originals belong to their owners. This project is not affiliated with any of them. Found a mistake or a changed screen? Open an issue.
 
 ## The full kit
 

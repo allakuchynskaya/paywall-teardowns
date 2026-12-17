@@ -2,7 +2,7 @@
 
 Higgsfield, an AI video tool, offers 50 bonus credits for a business email at sign-in, shows a discount with a timer on the home screen and repeats the same discount on the pricing page. Six screens on mobile web.
 
-I took these notes from my own screenshots, captured on 2 December 2026. Prices and offers change by country, account and week. Descriptions only, no screenshots: those belong to the app.
+I took these notes from my own screenshots, captured on 2 December 2026. Prices and offers change by country, account and week. No screenshots of the app: I redrew the key screens from my notes, the originals belong to the app.
 
 ## The path
 
@@ -21,6 +21,8 @@ flowchart LR
 ```
 
 ## Screen by screen
+
+![Higgsfield, four key screens redrawn: sign-in with 50 bonus credits, home banner with 31% off and a countdown, offer page with a timer, Pro monthly plan card](../assets/higgsfield-screens.png)
 
 ### 1. Sign-in with a credits bonus
 

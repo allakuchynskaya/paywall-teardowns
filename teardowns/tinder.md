@@ -2,7 +2,7 @@
 
 Tinder sells three subscription tiers, prices every plan per week and sells Super Likes and Boosts next to them. Eight screens, two ways in: the Likes tab and the profile.
 
-I took these notes from my own screenshots, captured on 2 December 2026. Prices and offers change by country, account and week. Descriptions only, no screenshots: those belong to the app.
+I took these notes from my own screenshots, captured on 2 December 2026. Prices and offers change by country, account and week. No screenshots of the app: I redrew the key screens from my notes, the originals belong to the app.
 
 ## The path
 
@@ -28,6 +28,8 @@ flowchart LR
 ```
 
 ## Screen by screen
+
+![Tinder, four key screens redrawn: Likes tab with a countdown, Plus paywall priced per week, Gold paywall, Super Likes packs](../assets/tinder-screens.png)
 
 ### 1. Likes tab with a countdown
 

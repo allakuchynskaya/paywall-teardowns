@@ -2,7 +2,7 @@
 
 Duolingo asks "paid or free?" as the last onboarding question, lets you choose the day of the trial reminder, and gives the 7-day trial only on yearly plans. Five screens from onboarding to the store sheet.
 
-I took these notes from my own screenshots, captured on 2 December 2026. The interface was in Russian, the quotes are my translation. Prices and offers change by country, account and week. Descriptions only, no screenshots: those belong to the app.
+I took these notes from my own screenshots, captured on 2 December 2026. The interface was in Russian, the quotes are my translation. Prices and offers change by country, account and week. No screenshots of the app: I redrew the key screens from my notes, the originals belong to the app.
 
 ## The path
 
@@ -20,6 +20,8 @@ flowchart LR
 ```
 
 ## Screen by screen
+
+![Duolingo, four key screens redrawn: paid or free question, free against Super table, reminder day picker, plans with a trial only on yearly](../assets/duolingo-screens.png)
 
 ### 1. Paid or free, as a question
 
